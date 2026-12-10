@@ -47,7 +47,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
-    "@lhci/cli": "0.16.1",
+    "@lhci/cli": "0.17.0",
     "depcheck": "1.4.7",
     "wrangler": "4.172.1"
   }
