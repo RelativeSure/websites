@@ -253,7 +253,7 @@ importers:
         version: 2.1.1
       js-yaml:
         specifier: ^5.0.0
-        version: 5.6.2
+        version: 5.7.0
       jsqr:
         specifier: ^1.4.0
         version: 1.4.0
@@ -2216,8 +2216,8 @@ packages:
   js-tokens@4.0.0:
     resolution: {integrity: sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==}
 
-  js-yaml@5.6.2:
-    resolution: {integrity: sha512-sdRI1lX9CcF2TGbGBgpzy7A4+IBwOKVtasPmXuU/L/vrW2IJABgSUpsZu0+N1OoSSsIgarWLaFCR7VvqQv2/5w==}
+  js-yaml@5.7.0:
+    resolution: {integrity: sha512-CA3rknHSGShsUUTKqxYOFiED5LyEVufr5trNeTW7N3Ex+blpzZ4q7z0Ltqal0mZBoJYpWr++A89Rz6JSTPTaEg==}
     hasBin: true
 
   jsesc@3.1.0:
@@ -4434,7 +4434,7 @@ snapshots:
 
   js-tokens@4.0.0: {}
 
-  js-yaml@5.6.2:
+  js-yaml@5.7.0:
     dependencies:
       argparse: 3.0.5
 
